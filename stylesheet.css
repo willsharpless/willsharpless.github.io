@@ -222,8 +222,42 @@ span.highlight {
   background-color: #ffffd0;
 }
 
-.intro-toggle {
+.intro-more {
   display: none;
+}
+
+.intro-more.is-open {
+  display: block;
+}
+
+.intro-toggle {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1772d0;
+  font: inherit;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.intro-toggle:focus,
+.intro-toggle:hover {
+  color: #f09228;
+}
+
+.casc-paper .two {
+  opacity: 0;
+}
+
+.casc-paper:hover .two {
+  opacity: 1;
+}
+
+.casc-paper .one img {
+  object-fit: contain;
+  background: white;
 }
 
 .thumb-tabs {
@@ -310,54 +344,29 @@ span.highlight {
     font-size: 28px;
   }
 
-  .intro-more {
-    display: none;
-  }
-
-  .intro-more.is-open {
-    display: block;
-  }
-
-  .intro-toggle {
-    display: inline-block;
-    margin: 0 0 8px;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    color: #1772d0;
-    font: inherit;
-    line-height: 1.45;
-    cursor: pointer;
-  }
-
-  .intro-toggle:focus,
-  .intro-toggle:hover {
-    color: #f09228;
-  }
-
   heading {
     display: block;
     padding-top: 8px;
   }
 
-  tr[onmouseover] {
+  :is(tr[onmouseover], .casc-paper) {
     display: block;
     padding: 18px 0 20px;
     border-bottom: 1px solid #e8e8e8;
   }
 
-  tr[onmouseover] > td {
+  :is(tr[onmouseover], .casc-paper) > td {
     display: block;
     width: calc(100vw - 32px) !important;
     max-width: calc(100vw - 32px) !important;
     padding: 8px 0 !important;
   }
 
-  tr[onmouseover] > td:first-child {
+  :is(tr[onmouseover], .casc-paper) > td:first-child {
     padding-bottom: 16px !important;
   }
 
-  tr[onmouseover] > td:last-child {
+  :is(tr[onmouseover], .casc-paper) > td:last-child {
     padding-top: 4px !important;
   }
 
